@@ -1,0 +1,418 @@
+        Instructions for                                          Page 0
+ Internship Report Drafting
+
+                        EISYSTEMS TECHNOLOGIES
+                  FF-112, Express Greens Plaza, Sector 1
+
+                    Vaishali ­ Delhi NCR ­ India 201010
+W: www.eisystems.in | E: info@eisystems.in | T: +91 977-3976-977
+Important sections in project report
+
+Makesure to keep these sections in your project report                                      Page
+
+1. Cover page of report                                                                     ..2
+
+2. Student declaration                                                                      ..3
+
+3. Content Table (With Serial Number, Title, Page Number)                                   ..4
+
+4. List of Figures (With Caption & Figure Number)                                           ..5
+
+5. List of Tables (With Caption & Table Number)                                             ..6
+
+6. Nomenclature / Notations if any.                                                         ..7
+
+7. Executive Summary                                                                        ..8
+
+8. Overview of Organization                                                                 ..9
+
+9. Project Summary (Preamble, Introduction, Motivation, Plan of Research)                   ..10
+
+10. Data Flow Diagram / Processflow                                                         ..11
+
+11. Code / Program with Supported Screenshots                                               ..12
+
+12. Input / Output Datasets with Screenshots.                                               ..13
+
+13. Images / Video links                                                                    ..14
+
+14. References.                                                                             ..15
+
+15. Student Self Evaluation                                                                 ..16
+
+16. Annexure 1 (Daily Activity Report)                                                      ..17
+
+17. Annexure 2 (Weekly Activity Report)                                                     ..18
+
+                                                                                                  Page 1
+
+                                                  EISYSTEMS TECHNOLOGIES
+                                            FF-112, Express Greens Plaza, Sector 1
+
+                                              Vaishali ­ Delhi NCR ­ India 201010
+                          W: www.eisystems.in | E: info@eisystems.in | T: +91 977-3976-977
+                                    [EISystems Logo]
+
+                         Internship Report
+
+                                     On
+
+                      (Title of the Internship)
+
+Submitted by                                                                                 Submitted to                             Page 2
+[Student Name 1]                                                                             [Trainer Name]
+[University Roll No]                                                                         [Designation of Trainer]
+[College Name]                                                                               EISystems Technologies
+                                                                                             &
+[Student Name 2]                                                                             Mayur Dev Sewak
+[University Roll No]                                                                         General Manager, Marketing & Operations
+[College Name]                                                                               EISystems Technologies
+
+[Student Name 3]                              EISYSTEMS TECHNOLOGIES
+[University Roll No]                    FF-112, Express Greens Plaza, Sector 1
+[College Name]
+                                          Vaishali ­ Delhi NCR ­ India 201010
+[Student Name 4]      W: www.eisystems.in | E: info@eisystems.in | T: +91 977-3976-977
+[University Roll No]
+[College Name]
+                              Student's Declaration                                                                                          Page 3
+
+I, [YOUR NAME].........................,a student of [B.Tech/B.E etc]............................... program,
+Roll No. [University Roll No] ............................. of the Department of [CSE/ECE/ME etc]
+............................................. , .................. College do hereby declare that I have completed the
+mandatory internship in Eisystems Technologies under the faculty guideship of [College
+Guide Name].................., Department of [CSE/ECE/ME] ................................
+, [College Name].................................... .
+
+                                                                                                                       (Signature and Date)
+
+Endorsements
+
+SIGNATURE
+[Faculty Guide Name]
+[Faculty Guide Department]
+[College Name]
+SIGNATURE
+[Head of Department Name]
+[Department Name]
+[College Name]
+
+                                                                         EISYSTEMS TECHNOLOGIES
+                                                                   FF-112, Express Greens Plaza, Sector 1
+
+                                                                     Vaishali ­ Delhi NCR ­ India 201010
+                                                 W: www.eisystems.in | E: info@eisystems.in | T: +91 977-3976-977
+                 Table of Content
+
+Serial No Title                                                                                           Page No
+
+.
+.
+.
+.
+.
+AS PER REQUIREMENT
+
+Kindly mention all major headlines/sections of your report with their respective page numbers in report.
+Major sections include summary, code section, data flow diagrams etc.
+
+                                                                                                                   Page 4
+
+                                         EISYSTEMS TECHNOLOGIES
+                                   FF-112, Express Greens Plaza, Sector 1
+
+                                     Vaishali ­ Delhi NCR ­ India 201010
+                 W: www.eisystems.in | E: info@eisystems.in | T: +91 977-3976-977
+                         List of Figures
+
+Serial No Image Caption                                                                              Page No
+
+.
+.
+.
+.
+.
+AS PER REQUIREMENT
+
+Kindly mention all images/figures used in your report with their respective page numbers in report.
+
+                                                                                                              Page 5
+
+                                                 EISYSTEMS TECHNOLOGIES
+                                           FF-112, Express Greens Plaza, Sector 1
+
+                                             Vaishali ­ Delhi NCR ­ India 201010
+                         W: www.eisystems.in | E: info@eisystems.in | T: +91 977-3976-977
+                         List of Tables
+
+Serial No Table Caption                                                                                 Page No
+
+.
+.
+.
+.
+.
+AS PER REQUIREMENT
+
+Kindly mention details of all tables used in your report with their respective page numbers in report.
+
+                                                                                                                 Page 6
+
+                                                 EISYSTEMS TECHNOLOGIES
+                                           FF-112, Express Greens Plaza, Sector 1
+
+                                             Vaishali ­ Delhi NCR ­ India 201010
+                         W: www.eisystems.in | E: info@eisystems.in | T: +91 977-3976-977
+Serial No Notations  Nomenclature / Notations (if any)
+
+                                 Description
+
+.
+.
+.
+.
+.
+AS PER REQUIREMENT
+
+                                                                                       Page 7
+
+                                             EISYSTEMS TECHNOLOGIES
+                                       FF-112, Express Greens Plaza, Sector 1
+
+                                         Vaishali ­ Delhi NCR ­ India 201010
+                     W: www.eisystems.in | E: info@eisystems.in | T: +91 977-3976-977
+Executive Summary                                                                                                  Page 8
+
+.
+.
+.
+.
+.
+.
+
+.
+.
+.
+.
+The internship report shall have a one-page executive summary.
+Please mention learning objectives and outcomes you achieved during internship phase (considering training &
+project phase both) and a summary of all the activities done by the intern during the period.
+
+                                                                         EISYSTEMS TECHNOLOGIES
+                                                                   FF-112, Express Greens Plaza, Sector 1
+
+                                                                     Vaishali ­ Delhi NCR ­ India 201010
+                                                 W: www.eisystems.in | E: info@eisystems.in | T: +91 977-3976-977
+Overview of Organization                                                                                           Page 9
+
+.
+.
+.
+.
+.
+.
+Suggestive contents
+Introduction of the Organization
+Vision, Mission and Values of the Organization
+Policy of the Organization, in relation with the intern role
+Details can be taken from www.eisystems.in/about.php
+
+                                                                         EISYSTEMS TECHNOLOGIES
+                                                                   FF-112, Express Greens Plaza, Sector 1
+
+                                                                     Vaishali ­ Delhi NCR ­ India 201010
+                                                 W: www.eisystems.in | E: info@eisystems.in | T: +91 977-3976-977
+Project Summary                                                                                                    Page10
+
+.
+.
+.
+.
+.
+.
+It must include
+Idea behind making this project
+About project.
+Software used in project.
+Technical apparatus requirements before making this project.
+Result or Working of project.
+Any research done? If yes then mention the process.
+
+                                                                         EISYSTEMS TECHNOLOGIES
+                                                                   FF-112, Express Greens Plaza, Sector 1
+
+                                                                     Vaishali ­ Delhi NCR ­ India 201010
+                                                 W: www.eisystems.in | E: info@eisystems.in | T: +91 977-3976-977
+Data Flow Diagram / Process Flow                                                                                   Page11
+
+.
+.
+.
+.
+.
+.
+It must include
+Logic & Process flow of software project, starting from input to output through all conditions involved in
+between.
+Your code must reflect the process you are going to mention here.
+
+                                                                         EISYSTEMS TECHNOLOGIES
+                                                                   FF-112, Express Greens Plaza, Sector 1
+
+                                                                     Vaishali ­ Delhi NCR ­ India 201010
+                                                 W: www.eisystems.in | E: info@eisystems.in | T: +91 977-3976-977
+Code / Program with Supported Screenshots                                                                          Page12
+
+.
+.
+.
+.
+.
+.
+It must include
+Set of Instructions / Syntax with proper commenting supported by screenshots
+(Please do not use mobile photographs for this purpose)
+
+                                                                         EISYSTEMS TECHNOLOGIES
+                                                                   FF-112, Express Greens Plaza, Sector 1
+
+                                                                     Vaishali ­ Delhi NCR ­ India 201010
+                                                 W: www.eisystems.in | E: info@eisystems.in | T: +91 977-3976-977
+Input / Output with Datasets & Supported Screenshots                                                               Page13
+
+.
+.
+.
+.
+.
+.
+It must include
+Input with Output captured in screenshot
+(Please do not use mobile photographs for this purpose)
+
+                                                                         EISYSTEMS TECHNOLOGIES
+                                                                   FF-112, Express Greens Plaza, Sector 1
+
+                                                                     Vaishali ­ Delhi NCR ­ India 201010
+                                                 W: www.eisystems.in | E: info@eisystems.in | T: +91 977-3976-977
+Images / Video Links                                                                                               Page14
+
+.
+.
+.
+.
+.
+.
+It must include
+It must include URL of video of the project you are making along with high quality pictures of project.
+
+                                                                         EISYSTEMS TECHNOLOGIES
+                                                                   FF-112, Express Greens Plaza, Sector 1
+
+                                                                     Vaishali ­ Delhi NCR ­ India 201010
+                                                 W: www.eisystems.in | E: info@eisystems.in | T: +91 977-3976-977
+References                                                                                                         Page15
+
+.
+.
+.
+.
+.
+.
+If there are any like URLs, Book & Authors, Papers etc.
+
+                                                                         EISYSTEMS TECHNOLOGIES
+                                                                   FF-112, Express Greens Plaza, Sector 1
+
+                                                                     Vaishali ­ Delhi NCR ­ India 201010
+                                                 W: www.eisystems.in | E: info@eisystems.in | T: +91 977-3976-977
+Student Self Evaluation of the Short-Term Internship
+
+Please rate your performance in the following areas:  1  2        3             4  5
+1) Oral communication
+2) Written communication                              1  2        3             4  5
+3) Initiative
+4) Interaction with staff                             1  2        3             4  5
+5) Attitude
+6) Dependability                                      1  2        3             4  5
+7) Ability to learn
+8) Planning and organization                          1  2        3             4  5
+9) Professionalism
+10) Creativity                                        1  2        3             4  5
+11) Quality of work
+12) Productivity                                      1  2        3             4  5
+13) Progress of learning
+14) Adaptability to organization's culture/policies   1  2        3             4  5
+15) OVERALL PERFORMANCE
+                                                      1  2        3             4  5
+
+                                                      1  2        3             4  5
+
+                                                      1  2        3             4  5
+
+                                                      1  2        3             4  5
+
+                                                      12          3             4  5
+
+                                                      1  2        3             4  5
+
+                                                      1  2        3             4  5
+
+Rating Scale: 5 will be Best while 1 will be Worst
+
+                                                      Signature of the Student
+
+                                                                                      Page16
+
+                        EISYSTEMS TECHNOLOGIES
+                  FF-112, Express Greens Plaza, Sector 1
+
+                    Vaishali ­ Delhi NCR ­ India 201010
+W: www.eisystems.in | E: info@eisystems.in | T: +91 977-3976-977
+                 Annexure 1
+            Daily Activity Report
+
+                            Week No: ______
+            (1/2/3/4/5/6/7/8/9/10/11/12/13/14/15/16)
+
+Day & Date  Brief Description of Daily  Learning Outcome                      Person In-Charge
+                      Activity
+   Day 1
+   Day 2
+   Day 3
+   Day 4
+   Day 5
+
+Important
+A day without training session will be considered for home work / revision purpose, you may mention what work you did
+on that particular day.
+
+                                                                                                                       Page17
+
+                                    EISYSTEMS TECHNOLOGIES
+                              FF-112, Express Greens Plaza, Sector 1
+
+                                Vaishali ­ Delhi NCR ­ India 201010
+            W: www.eisystems.in | E: info@eisystems.in | T: +91 977-3976-977
+Week(s)         Annexure 2
+Week 1   Weekly Progress Report
+Week 2
+Week 3                   Week No: ______
+Week 4   (1/2/3/4/5/6/7/8/9/10/11/12/13/14/15/16)
+Week 5
+Week 6                         Summary of Weekly Activity
+Week 7
+Week 8                                         ..
+                                               ..
+    ..
+    ..
+Week 16
+
+                                                                           Page18
+
+                                 EISYSTEMS TECHNOLOGIES
+                           FF-112, Express Greens Plaza, Sector 1
+
+                             Vaishali ­ Delhi NCR ­ India 201010
+         W: www.eisystems.in | E: info@eisystems.in | T: +91 977-3976-977
+

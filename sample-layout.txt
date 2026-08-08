@@ -1,0 +1,632 @@
+              Internship Report
+                       On
+
+Customer Churn Prediction Using Machine
+                   Learning
+
+Submitted by                                   Submitted to
+
+A Kartik                                       Mallika Srivastava
+324506402002                                   Head, Training Delivery
+Andhra University College of Engineering (A),  EISystems Technologies
+Visakhapatnam ­ 530003
+                                               &
+                                                Mayur Dev Sewak
+                                                General Manager,
+                                                Marketing & Operations
+                                                EISystems Technologies
+
+                                                                                            1
+                Student's Declaration
+
+I, A Kartik,a student of B.Tech program, Roll No. 324506402002 of the Department
+of Computer Science and Engineering Andhra University College of Engineering, do
+hereby declare that I have completed the mandatory internship in Eisystems
+Technologies under the faculty guideship of Valli Kumari Vatsavayi,Department of
+Computer Science and Engineering,Andhra University College of Engineering.
+
+                                                                              (Signature and Date)
+
+                                                                                 10/07/2026
+
+Endorsements
+SIGNATURE
+Valli Kumari Vatsavayi
+Computer Science and Engineering
+Andhra University College of Engineering
+
+                                                                                                                                   2
+                 Table of Content
+
+Serial No Title                     Page No
+
+1   Cover Page                      1
+
+2   Student Declaration             2
+
+3   Table of Contents               3
+
+4   List of Figures                 4
+
+5   List of Tables                  5
+
+6   Nomenclature / Notations        6
+
+7   Executive Summary               7
+
+8   Overview of Organization (EI    8-9
+
+    Systems Technologies)
+
+9   Project Summary (Introduction,  10-11
+
+    Objective, Motivation)
+
+10  Data Flow Diagram / Process Flow 12
+
+11  Code / Program with Screenshots 13-17
+
+12  Input / Output Datasets with    18-22
+
+    Screenshots
+
+13  Images / Video Link / GitHub link 23
+
+14  References                      24
+
+15  Student Self Evaluation         25
+
+16  Annexure 1 ­ Daily Activity Report 26-28
+
+17  Annexure 2 ­ Weekly Activity Report 29
+
+                                              3
+    List of Figures
+
+Serial No Image Caption          Page No
+
+1   Customer Dataset Preview     18
+
+2   Feature Encoding Process     21
+
+3   Customer Churn Distribution  19
+
+4   Average Monthly Charges vs Churn 20
+
+5   Customer Tenure vs Churn     19
+
+6   Contract Type vs Churn       20
+
+7   Internet Service vs Churn    20
+
+8   Train-Test Data Split        21
+
+9   Model Performance Comparison 22
+
+10  Customer Churn Prediction Result 22
+
+                                          4
+   List of Tables
+
+Serial No Table Caption  Page No
+
+1  Customer Dataset Preview 18
+
+2  Data Cleaning Summary 18
+
+3  Feature Encoding Details 21
+
+4  Model Performance Metrics 22
+
+                                  5
+                Nomenclature / Notations
+
+Serial No  Notation  Description
+1
+2          ML        Machine Learning
+3
+4          EDA       Exploratory Data Analysis
+5
+6          CSV       Comma Separated Values
+7
+8          df        Data Frame
+
+9          LR        Logistic Regression
+
+10         RF        Random Forest
+
+           X         Input Features
+
+           y         Target Variable (Churn)
+
+           ROC-AUC   Receiver Operating Characteristic - Area
+                     Under Curve
+
+           F1        F1 Score (Harmonic Mean of Precision and
+                     Recall)
+
+                                                               6
+Executive Summary
+
+The six-week internship at EI Systems Technologies provided me with an excellent
+opportunity to gain practical knowledge in the field of Data Science and Machine
+Learning. During the internship, I learned the fundamentals of Python programming,
+data analysis, data visualization, and machine learning algorithms. The training
+sessions helped me understand how machine learning techniques can be applied to
+solve real-world business problems using data.
+
+As part of the internship, I completed a project titled "Customer Churn Prediction
+Using Machine Learning." The main objective of the project was to predict whether
+a telecom customer is likely to discontinue the company's services based on various
+customer-related features. I began by understanding the dataset, identifying missing
+values and duplicate records, and performing data cleaning and preprocessing.
+Categorical features were converted into numerical values using feature encoding so
+that they could be used for machine learning.
+
+After preprocessing the data, I performed Exploratory Data Analysis (EDA) to identify
+important patterns and relationships between different customer attributes. Various
+visualizations were created to study factors such as customer tenure, monthly
+charges, contract type, internet service, and customer churn. These analyses helped
+in understanding the key factors influencing customer retention.
+
+The entire project was implemented using Python in Jupyter Notebook with the
+help of libraries such as Pandas, NumPy, Matplotlib, and Scikit-learn. After training
+the machine learning model, its performance was evaluated using appropriate
+evaluation metrics, and predictions were generated for customer churn based on the
+processed data.
+
+This internship significantly improved my understanding of the complete machine
+learning workflow, including data collection, preprocessing, visualization, model
+building, and evaluation. It also enhanced my programming skills, analytical thinking,
+and problem-solving ability. Overall, the internship was a valuable learning
+experience that provided practical exposure to Data Science and strengthened my
+confidence in working on real-world machine learning projects.
+
+                                                                                                                                   7
+Overview of Organization
+
+Introduction of the Organization
+
+EI Systems Technologies is one of India's leading training and technology
+organizations, providing skill development programs for engineering
+students and professionals. The organization conducts workshops,
+internships, certification programs, and industrial training in various
+emerging technologies such as Data Science, Machine Learning, Artificial
+Intelligence, Cybersecurity, Internet of Things (IoT), Robotics,
+Automobiles, and Web Development. Through its practical learning
+approach, EI Systems helps students bridge the gap between academic
+knowledge and industry requirements.
+
+The organization has collaborated with several prestigious institutions
+across India, including IITs, NITs, IISc, IIITs, and top engineering colleges.
+Since its establishment, EI Systems has trained approximately 50,000
+students and has reached more than 2 lakh students through its various
+technical workshops, internship programs, and outreach initiatives.
+
+Vision
+
+The vision of EI Systems Technologies is to empower students with
+industry-relevant technical skills and practical knowledge, enabling them
+to become competent professionals capable of solving real-world
+problems using modern technologies.
+
+Mission
+
+The mission of EI Systems Technologies is to provide high-quality technical
+training, internship opportunities, and hands-on project experience that
+enhance students' employability and prepare them for successful careers
+in the technology industry.
+
+Values of the Organization
+
+   · Deliver quality technical education through practical learning.
+
+   · Encourage innovation, creativity, and continuous learning.
+
+                                                                                                                                   8
+   · Promote ethical and professional work practices.
+   · Bridge the gap between academic education and industry
+
+      expectations.
+   · Support students in developing technical, analytical, and problem-
+
+      solving skills.
+Policy of the Organization in Relation to the Intern Role
+During the internship, EI Systems Technologies provided structured
+learning through online training sessions, project guidance, and
+continuous mentor support. Interns were expected to complete assigned
+learning modules, actively participate in project development, maintain
+regular progress, and submit reports within the given timeline. The
+organization encouraged independent learning while providing technical
+assistance whenever required.
+As part of my internship, I worked on the project "Customer Churn
+Prediction Using Machine Learning." This project allowed me to apply the
+concepts learned during training, including data preprocessing,
+exploratory data analysis, machine learning model development,
+performance evaluation, and project deployment. The internship
+significantly improved my practical knowledge of Data Science and
+enhanced my confidence in developing real-world machine learning
+applications.
+
+                                                                                                                                   9
+Project Summary
+
+Idea Behind Making This Project
+
+Customer churn is one of the most common and costly problems faced by
+subscription-based businesses such as telecom, banking, and streaming services.
+Acquiring a new customer is significantly more expensive than retaining an existing
+one, so the idea behind this project was to build a data-driven system that could
+identify customers who are likely to discontinue a service before they actually leave.
+This allows a business to take proactive retention measures, such as personalized
+offers or improved service, rather than reacting after the customer has already
+churned.
+
+About the Project
+
+This project is an end-to-end Customer Churn Prediction system built using the Telco
+Customer Churn dataset, which contains 7,043 customer records with 21 attributes
+such as tenure, contract type, monthly charges, internet service, and payment
+method. The project follows the complete data science pipeline: data cleaning,
+exploratory data analysis and visualization, feature encoding, model training, model
+evaluation, and finally, a reusable prediction function that can take a new customer's
+details and predict whether that customer is likely to churn, along with a probability
+score. Two machine learning models were built and compared -- Logistic Regression
+and Random Forest -- to determine which performs better for this business
+problem.
+
+Software Used in Project
+
+    Python 3
+    Jupyter Notebook (for development and documentation)
+    Pandas (data cleaning and manipulation)
+    Matplotlib (data visualization)
+    Scikit-learn (model building and evaluation)
+    NumPy (used internally by Pandas and Scikit-learn for numerical operations)
+
+Technical Apparatus Requirements Before Making This Project
+
+    A computer/laptop with at least 4GB RAM (Windows, used here)
+    Python 3 installed, along with pip package manager
+
+                                                                                                                                 10
+    Required libraries installed: pandas, matplotlib, scikit-learn, numpy, jupyter
+    Stable internet connection (to download the dataset from Kaggle and install
+
+       packages)
+    A Kaggle account, to access and download the Telco Customer Churn dataset
+
+Result / Working of the Project
+
+After cleaning the dataset (removing missing values and duplicates), the data was
+explored visually to identify churn patterns. It was found that customers with month-
+to-month contracts, low tenure, and higher monthly charges were at the highest risk
+of churning. After encoding categorical features and splitting the data into training
+and testing sets, two models were trained: Logistic Regression and Random Forest.
+Logistic Regression achieved an accuracy of 74.5%, recall of 77.9%, and an ROC-AUC
+score of 0.846. Random Forest achieved a slightly higher accuracy of 77%, but a
+lower recall of 62%. Since correctly identifying customers who are likely to churn
+(recall) is more valuable to the business than overall accuracy, Logistic Regression
+was selected as the final recommended model. A reusable predict_churn() function
+was also built, which takes a new customer's raw details as input and returns a churn
+prediction along with a probability percentage, making the model directly usable for
+real-world scenarios.
+
+Research Done
+
+Yes, research was carried out at multiple stages of the project. Before starting, prior
+work and standard practices around churn prediction on the Telco dataset were
+reviewed to understand which features are typically most predictive of churn
+(contract type, tenure, and charges), and which preprocessing steps are commonly
+required, such as handling the blank string values in the TotalCharges column. During
+model building, research was done on handling class imbalance, since churned
+customers form a minority (about 26%) of the dataset -- this led to using the
+class_weight='balanced' parameter in both models rather than more complex
+resampling techniques. Model evaluation metrics (precision, recall, F1-score, ROC-
+AUC) were also studied to understand which metric best reflects business priorities
+for a churn-prediction use case, ultimately guiding the choice of recall and ROC-AUC
+as the deciding metrics over plain accuracy.
+
+                                                                                                                                 11
+Data Flow Diagram / Process Flow
+
+                                                                                                                                 12
+Code / Program with Supported Screenshots
+
+1.Data Loading
+
+2.Data Cleaning
+
+                                                                                                                                 13
+3. Data Visualization
+
+                                                                                                                                 14
+4. Feature Encoding
+5. Train/Test Split & Scaling
+
+                                                                                                                                 15
+6. Model Building
+7. Model Evaluation
+
+                                                                                                                                 16
+8. Testing Multiple Customers
+
+                                                                                                                                 17
+Input / Output with Datasets & Supported Screenshots
+
+1. Data Loading
+2. Data Cleaning
+
+                                                                                                                                 18
+3. Data Visualization
+
+                                                                                                                                 19
+20
+4. Feature Encoding
+5. Train/Test Split & Scaling
+6. Model Building
+
+                                                                                                                                 21
+7. Model Evaluation
+8. Testing Multiple Customers
+
+                                                                                                                                 22
+Images / Video Links
+
+· Project Demonstration Video:
+
+https://drive.google.com/file/d/1ldaGNVbNsE1zvu6srX6TOTxe5XiuGkbT/v
+iew?usp=sharing
+
+· GitHub Repository:
+
+https://github.com/karthik5569/Customer-Churn-Prediction
+
+· Project Screenshots:
+
+                                                                                                                                 23
+References
+
+· Dataset source: Telco Customer Churn Dataset ­ Kaggle
+   (https://www.kaggle.com/datasets/blastchar/telco-
+  customer-churn)
+
+  Documentation referred to:
+
+· Pandas Documentation ­
+  https://pandas.pydata.org/docs/
+
+· Scikit-learn Documentation ­
+   https://scikit-learn.org/stable/
+
+· Matplotlib Documentation ­
+  https://matplotlib.org/stable/
+
+· Jupyter Notebook Documentation -
+  https://jupyter-notebook.readthedocs.io/
+
+· General web searches/tutorials while debugging (e.g.,
+  the boxplot labels error, understanding
+  class_weight='balanced', etc.)
+
+                                                                                                                                 24
+Student Self Evaluation of the Short-Term Internship
+
+· Please rate your performance in the following areas:
+
+1) Oral communication                                   4
+
+2) Written communication                                4
+
+3) Initiative                                           4
+
+4) Interaction with staff                               4
+
+5) Attitude                                             5
+
+6) Dependability                                        4
+
+7) Ability to learn                                     4
+
+8) Planning and organization                            5
+
+9) Professionalism                                      4
+
+10) Creativity                                          5
+
+11) Quality of work                                     5
+
+12) Productivity                                        5
+
+13) Progress of learning                                4
+
+14) Adaptability to organization's culture/policies     4
+
+15) OVERALL PERFORMANCE                                 4
+
+Rating Scale: 5 will be Best while 1 will be Worst
+
+                                                     Signature of the Student
+
+                                                           25
+                                 Annexure 1
+                            Daily Activity Report
+
+Week No: 1                                            Learning Outcome                      Person
+Day & Date Brief Description of Daily Activity                                              In-
+                                                                                            Charge
+
+       Introduction to Data Science & Machine Understood the role of Data
+
+Day 1  Learning; Python installation; Print function Science/ML and set up the              Mentor
+
+       and comments                                   Python environment
+
+Day 2  Variables, constants, naming conventions;      Learned how Python stores
+       Number and String datatypes                    and names different types of Mentor
+                                                      data
+
+Day 3  List and List Methods; Tuple                   Learned to store and
+                                                      manipulate collections of data Mentor
+                                                      using lists and tuples
+
+Day 4  Dictionary, Set, Boolean, User Input &         Learned key-value data                Mentor
+       Typecasting                                    storage, unique collections,
+                                                      and handling user input
+
+Day 5  Control Statements and Loops in Python;        Learned conditional logic and
+       Project 1 (Quiz Game)                          iteration; applied it in a mini Mentor
+                                                      quiz game project
+
+Week No: 2                                            Learning Outcome                      Person In-
+Day & Date Brief Description of Daily Activity                                              Charge
+
+Day 1  File Handling in Python                        Learned to read from  and  write  to  Mentor
+                                                      files using Python
+
+Day 2  Functions in Python                            Learned to write reusable blocks      Mentor
+                                                      of code using functions
+
+Day 3  Packages and Modules                           Learned to  organize and import       Mentor
+                                                      code using  packages and modules
+
+Day 4  Exception Handling                             Learned to handle runtime errors      Mentor
+                                                      gracefully using try-except blocks
+
+Day 5  OOPs Concepts (Classes, Objects, Inheritance)  Learned Object-Oriented    Python     Mentor
+                                                      Programming principles in
+
+                                                                                                    26
+Week No: 3                                            Learning Outcome                 Person
+Day & Date Brief Description of Daily Activity                                         In-
+                                                                                       Charge
+
+Day 1  Introduction to NumPy; array creation and      Learned to perform fast
+       operations                                     numerical computations using Mentor
+                                                      NumPy arrays
+
+Day 2  NumPy indexing, slicing, and broadcasting      Learned to efficiently access    Mentor
+                                                      and manipulate array data
+
+Day 3  Introduction to Pandas; Series and             Learned the core data            Mentor
+       DataFrame basics                               structures used for handling
+                                                      tabular data
+
+Day 4  Pandas data cleaning, filtering, and grouping  Learned to clean, filter and     Mentor
+                                                      summarize real-world datasets
+
+Day 5  Introduction to Matplotlib; basic plotting     Learned to visualize data using  Mentor
+                                                      line, bar, and scatter plots
+
+Week No: 4                                            Learning Outcome                 Person
+Day & Date Brief Description of Daily Activity                                         In-
+                                                                                       Charge
+
+Day 1  Introduction to Machine Learning; how          Understood the fundamental       Mentor
+       Machine Learning works                         concepts and workflow of ML
+
+Day 2  Train-Test Split and Model Scoring             Learned to split data for
+                                                      training/testing and evaluate Mentor
+                                                      model performance
+
+Day 3  Project 1 & Project 2 (ML mini-projects)       Applied ML concepts on small     Mentor
+Day 4                                                 practice datasets
+       Project 3; Introduction to Support Vector
+       Machine                                        Learned and implemented the      Mentor
+                                                      SVM classification algorithm
+
+Day 5  Project 4 & Project 5                          Practiced building and           Mentor
+                                                      evaluating classification
+                                                      models
+
+                                                                                               27
+Week No: 5                                                Learning Outcome                    Person
+Day & Date Brief Description of Daily Activity                                                In-
+                                                                                              Charge
+
+                                                          Strengthened understanding of
+
+Day 1  Project 6 & Project 7 (advanced ML projects) end-to-end ML project                     Mentor
+
+                                                          workflow
+
+Day 2  Model Deployment concepts                          Learned the basics of how           Mentor
+                                                          trained ML models are
+                                                          deployed for real use
+
+Day 3  Model Demonstration session                        Reviewed and demonstrated           Mentor
+                                                          previously built models
+
+       Selected dataset for capstone project: Telco       Identified a real-world business
+       Customer Churn (Kaggle)
+Day 4                                                     problem: customer churn             Mentor
+
+                                                          prediction
+
+Day 5  Business problem understanding; dataset            Understood dataset features,
+       structure review                                   target variable, and business Mentor
+                                                          context
+
+Week No: 6                                                Learning Outcome                    Person In-
+Day & Date Brief Description of Daily Activity                                                Charge
+
+Day 1  Data Cleaning: handled missing TotalCharges Learned to prepare raw data for            Mentor
+       values, removed duplicates, dropped customerID analysis and modeling
+
+Day 2  Exploratory Data Analysis & Visualization using    Identified key churn patterns       Mentor
+       Matplotlib (churn distribution, tenure, contract   through visual analysis
+       type, charges)
+
+Day 3  Feature Encoding (Label & One-Hot Encoding),       Learned to convert categorical      Mentor
+       Train-Test Split, Feature Scaling                  data into model-ready numeric
+                                                          format
+
+Day 4  Model Training (Logistic Regression & Random       Learned to train and compare
+       Forest) and Evaluation (Accuracy, Precision,       classification models using proper Mentor
+       Recall, F1, ROC-AUC)                               metrics
+
+Day 5  Built reusable predict_churn() function; prepared  Learned to make the model      the  Mentor
+       README.md, requirements.txt, and final             usable for new customer
+       internship report                                  predictions and documented
+                                                          complete project
+
+                                                                                                      28
+               Annexure 2
+        Weekly Progress Report
+
+Week(s) Summary of Weekly Activity
+
+Week 1  Learned Python fundamentals -- variables, datatypes,
+        print function, lists, tuples, dictionaries, sets, control
+        statements, and loops. Completed Project 1 (Quiz
+        Game).
+
+            Learned file handling, functions, packages & modules,
+Week 2 exception handling, and Object-Oriented Programming
+
+            (OOP) concepts in Python.
+
+            Learned NumPy for numerical computing and Pandas
+Week 3 for data manipulation and cleaning; introduced to data
+
+            visualization using Matplotlib.
+
+            Studied core Machine Learning concepts, train-test
+Week 4 split, and model scoring. Completed ML mini-projects
+
+            (Project 1­5) and learned Support Vector Machine.
+
+            Completed advanced ML projects (Project 6 & 7),
+Week 5 learned model deployment basics, and selected the
+
+            Telco Customer Churn dataset for the capstone project.
+
+Week 6  Built a complete end-to-end Customer Churn Prediction
+        project: data cleaning, EDA, feature encoding, model
+        training (Logistic Regression & Random Forest),
+        evaluation, a reusable prediction function, and final
+        documentation (README, requirements.txt, internship
+        report).
+
+                                                                    29
+

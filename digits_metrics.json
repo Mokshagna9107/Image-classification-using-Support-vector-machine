@@ -1,0 +1,91 @@
+{
+  "dataset": "scikit-learn Digits",
+  "image_shape": [
+    8,
+    8
+  ],
+  "train_samples": 1437,
+  "test_samples": 360,
+  "test_accuracy": 0.9833,
+  "cross_validation_accuracy": 0.9805,
+  "best_parameters": {
+    "svc__C": 10,
+    "svc__gamma": 0.01,
+    "svc__kernel": "rbf"
+  },
+  "classification_report": {
+    "0": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 36.0
+    },
+    "1": {
+      "precision": 0.9722222222222222,
+      "recall": 0.9722222222222222,
+      "f1-score": 0.9722222222222222,
+      "support": 36.0
+    },
+    "2": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 35.0
+    },
+    "3": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 37.0
+    },
+    "4": {
+      "precision": 0.9459459459459459,
+      "recall": 0.9722222222222222,
+      "f1-score": 0.958904109589041,
+      "support": 36.0
+    },
+    "5": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 37.0
+    },
+    "6": {
+      "precision": 0.972972972972973,
+      "recall": 1.0,
+      "f1-score": 0.9863013698630136,
+      "support": 36.0
+    },
+    "7": {
+      "precision": 0.9473684210526315,
+      "recall": 1.0,
+      "f1-score": 0.972972972972973,
+      "support": 36.0
+    },
+    "8": {
+      "precision": 1.0,
+      "recall": 0.9428571428571428,
+      "f1-score": 0.9705882352941176,
+      "support": 35.0
+    },
+    "9": {
+      "precision": 1.0,
+      "recall": 0.9444444444444444,
+      "f1-score": 0.9714285714285714,
+      "support": 36.0
+    },
+    "accuracy": 0.9833333333333333,
+    "macro avg": {
+      "precision": 0.9838509562193772,
+      "recall": 0.9831746031746033,
+      "f1-score": 0.9832417481369939,
+      "support": 360.0
+    },
+    "weighted avg": {
+      "precision": 0.9838509562193773,
+      "recall": 0.9833333333333333,
+      "f1-score": 0.9833234474833993,
+      "support": 360.0
+    }
+  }
+}
